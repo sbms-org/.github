@@ -1,6 +1,6 @@
 # sbms org ai
 
-* **[web app](https://sbmsai.vercel.app)** : Landing.
+* **[landing](https://sbmsai.vercel.app)** : Landing.
 * **[mobile app](https://github.com/sbms-org/mobile-releases/releases/latest)** : Mobile App.
 * **[web app](https://sbmswebai.vercel.app)** : Web App.
 * **[admin app](https://sbmsadmin.vercel.app)** : Administrator App
