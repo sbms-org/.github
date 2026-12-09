@@ -15,5 +15,5 @@ Development is coordinated in [dicussions](https://github.com/orgs/sbms-org/disc
 
 ### bug and issue reports
 
-- [mobile app](https://docs.google.com/spreadsheets/d/1OVkbjpNKb15Lf5h0sX1WWVbsGU7NcO40fxZqy1on80Y/edit?gid=0#gid=0)
-- [web and admin app](https://docs.google.com/spreadsheets/d/1c7doMqnWSQYOP_1cLnOhvdd-NSoF_qnxgOPGhjB8U8w/edit?gid=0#gid=0)
+- [mobile app](https://docs.google.com/spreadsheets/d/1yY-BNyTl5wOwraWyM2ggb5q9kci6lSf6k7jjkZtcAtY/edit?usp=sharing)
+- [web and admin app](https://docs.google.com/spreadsheets/d/1AkY1rC595tF-Bk0Yl-jvzQBgdxExHPQLBCon3tVsPhc/edit?usp=sharing)
